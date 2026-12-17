@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F6FA"/>
+  <ellipse cx="300" cy="462" rx="145" ry="20" fill="#0F1E36" fill-opacity="0.1"/>
+  <!-- Wall prongs -->
+  <rect x="220" y="128" width="22" height="58" rx="6" fill="#CBD5E1"/>
+  <rect x="358" y="128" width="22" height="58" rx="6" fill="#CBD5E1"/>
+  <!-- GaN Charger body -->
+  <rect x="180" y="176" width="240" height="270" rx="34" fill="#0F1E36"/>
+  <rect x="180" y="176" width="240" height="72" rx="28" fill="#1B3154"/>
+  <!-- Ports -->
+  <rect x="255" y="290" width="90" height="22" rx="11" fill="#0B1424" stroke="#FF6B2C" stroke-width="4"/>
+  <rect x="255" y="334" width="90" height="22" rx="11" fill="#0B1424" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="242" y="378" width="116" height="24" rx="6" fill="#0B1424" stroke="#94A3B8" stroke-width="3"/>
+  <!-- 65W subtle indicator -->
+  <circle cx="300" cy="216" r="8" fill="#FF6B2C"/>
+</svg>
+

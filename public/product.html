@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — Shopio</title>
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" id="product-breadcrumb" aria-label="Breadcrumb"></nav>
+    <div id="product-detail-container"></div>
+
+    <section class="section-block" id="related-section" style="display:none;">
+      <div class="section-header">
+        <div>
+          <h2>Related Products</h2>
+          <p>More picks from this category.</p>
+        </div>
+      </div>
+      <div class="product-grid" id="related-products-grid"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="/js/product.js"></script>
+</body>
+</html>
+

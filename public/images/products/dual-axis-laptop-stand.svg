@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F6FA"/>
+  <ellipse cx="300" cy="462" rx="170" ry="20" fill="#0F1E36" fill-opacity="0.09"/>
+  <!-- Base plate -->
+  <rect x="155" y="410" width="290" height="24" rx="10" fill="#0F1E36"/>
+  <!-- Dual-axis arm -->
+  <path d="M230 410L345 275" stroke="#94A3B8" stroke-width="28" stroke-linecap="round"/>
+  <path d="M345 275L260 190" stroke="#CBD5E1" stroke-width="22" stroke-linecap="round"/>
+  <!-- Hinges -->
+  <circle cx="230" cy="404" r="14" fill="#FF6B2C"/>
+  <circle cx="345" cy="275" r="15" fill="#0F1E36"/>
+  <circle cx="345" cy="275" r="6" fill="#FF6B2C"/>
+  <!-- Laptop tray -->
+  <path d="M135 235L425 140L445 162L155 257Z" fill="#0F1E36"/>
+  <path d="M135 235L160 258L190 248" stroke="#FF6B2C" stroke-width="8" stroke-linecap="round"/>
+</svg>
+

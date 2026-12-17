@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F6FA"/>
+  <ellipse cx="300" cy="468" rx="150" ry="22" fill="#0F1E36" fill-opacity="0.08"/>
+  <!-- Charging case -->
+  <rect x="175" y="250" width="250" height="190" rx="56" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+  <path d="M175 316H425" stroke="#E2E8F0" stroke-width="4"/>
+  <rect x="183" y="200" width="234" height="72" rx="36" fill="#0F1E36"/>
+  <!-- Left earbud -->
+  <rect x="220" y="155" width="54" height="96" rx="27" fill="#FFFFFF" stroke="#0F1E36" stroke-width="4"/>
+  <circle cx="247" cy="182" r="14" fill="#0F1E36"/>
+  <rect x="242" y="218" width="10" height="24" rx="5" fill="#FF6B2C"/>
+  <!-- Right earbud -->
+  <rect x="326" y="155" width="54" height="96" rx="27" fill="#FFFFFF" stroke="#0F1E36" stroke-width="4"/>
+  <circle cx="353" cy="182" r="14" fill="#0F1E36"/>
+  <rect x="348" y="218" width="10" height="24" rx="5" fill="#FF6B2C"/>
+  <!-- LED indicator -->
+  <circle cx="300" cy="348" r="7" fill="#FF6B2C"/>
+</svg>
+

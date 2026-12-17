@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopio — Modern Tech, Workspace &amp; Everyday Carry</title>
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">Curated Essentials &bull; Built to Last</span>
+          <h1 class="hero-title">Upgrade Your Desk, Sound &amp; <span>Everyday Carry</span></h1>
+          <p class="hero-subtitle">
+            Discover thoughtfully designed audio gear, tactile workspace tools, and smart travel essentials — backed by fast fulfillment and transparent stock tracking.
+          </p>
+          <div class="hero-cta-group">
+            <a href="/shop.html" class="btn btn-primary">Shop All Products</a>
+            <a href="/shop.html?badge=Bestseller" class="btn btn-outline" style="background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(255,255,255,0.28);">View Bestsellers</a>
+          </div>
+        </div>
+        <div class="hero-showcase" id="hero-showcase">
+          <!-- Populated dynamically from /api/products -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block container">
+      <div class="section-header">
+        <div>
+          <h2>Shop by Category</h2>
+          <p>Explore collections crafted for focus, comfort, and mobility.</p>
+        </div>
+        <a href="/shop.html" class="btn btn-outline btn-sm">Browse Catalog</a>
+      </div>
+      <div class="category-grid" id="home-categories"></div>
+    </section>
+
+    <section class="section-block container">
+      <div class="section-header">
+        <div>
+          <h2>Featured &amp; Top Rated</h2>
+          <p>Customer favorites ready to ship from our inventory.</p>
+        </div>
+        <a href="/shop.html?sort=rating" class="btn btn-outline btn-sm">See All</a>
+      </div>
+      <div class="product-grid" id="home-featured-products"></div>
+    </section>
+
+    <section class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <h3>Free Shipping Over ₹1,999</h3>
+          <p>Automatic free standard delivery whenever your cart reaches ₹1,999 or more (flat ₹99 below ₹1,999).</p>
+        </div>
+        <div class="trust-item">
+          <h3>Real-Time Stock Accuracy</h3>
+          <p>Every order updates inventory atomically in SQLite so items are never oversold.</p>
+        </div>
+        <div class="trust-item">
+          <h3>Risk-Free Demo Checkout</h3>
+          <p>Practice full order placement and order tracking with simulated payment methods.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>
+

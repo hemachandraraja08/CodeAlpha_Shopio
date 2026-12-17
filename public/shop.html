@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog — Shopio</title>
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Shopio Catalog</h1>
+        <p>Filter by category, price range, availability, and rating.</p>
+      </div>
+    </section>
+
+    <div class="container shop-layout">
+      <aside class="card filter-panel" aria-label="Product filters">
+        <h2>Filter Products</h2>
+        <form id="filter-form">
+          <div class="form-group">
+            <label class="form-label" for="filter-search">Keyword</label>
+            <input class="form-control" id="filter-search" type="search" placeholder="Search products..." />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="filter-category">Category</label>
+            <select class="form-control" id="filter-category">
+              <option value="">All Categories</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="filter-min-price">Min (₹)</label>
+              <input class="form-control" id="filter-min-price" type="number" min="0" step="50" placeholder="500" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="filter-max-price">Max (₹)</label>
+              <input class="form-control" id="filter-max-price" type="number" min="0" step="50" placeholder="5000" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;font-weight:600;font-size:0.9rem;">
+              <input id="filter-in-stock" type="checkbox" />
+              In stock only
+            </label>
+          </div>
+
+          <div style="display:flex;gap:0.5rem;">
+            <button type="submit" class="btn btn-primary btn-sm" style="flex:1;">Apply</button>
+            <button type="button" id="filter-reset-btn" class="btn btn-outline btn-sm">Reset</button>
+          </div>
+        </form>
+      </aside>
+
+      <section aria-label="Product results">
+        <div class="card shop-toolbar">
+          <span id="results-count" style="font-weight:700;color:var(--navy-900);">Loading products...</span>
+          <div style="display:flex;align-items:center;gap:0.6rem;">
+            <label for="sort-select" class="form-label" style="margin:0;">Sort:</label>
+            <select id="sort-select" class="form-control" style="width:auto;padding:0.42rem 0.75rem;">
+              <option value="newest">Newest</option>
+              <option value="rating">Highest Rated</option>
+              <option value="price_asc">Price: Low to High</option>
+              <option value="price_desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="catalog-grid"></div>
+        <div class="pagination-bar" id="catalog-pagination"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="/js/shop.js"></script>
+</body>
+</html>
+

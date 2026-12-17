@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 44" fill="none" role="img" aria-label="Shopio">
+  <rect x="2" y="3" width="38" height="38" rx="11" fill="#0F1E36"/>
+  <path d="M13.5 18C13.5 13.4 16.8 10 21 10C25.2 10 28.5 13.4 28.5 18" stroke="#FF6B2C" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="10.5" y="17" width="21" height="16.5" rx="4.5" fill="#FFFFFF"/>
+  <path d="M17 24.8L20 27.8L25.5 22.3" stroke="#0F1E36" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32.5" cy="11.5" r="3" fill="#FF6B2C"/>
+  <text x="50" y="30" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.03em" fill="#0F1E36">Shop<tspan fill="#FF6B2C">io</tspan></text>
+</svg>

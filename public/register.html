@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — Shopio</title>
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main-content" class="container">
+    <section class="card auth-wrapper">
+      <h1>Create Account</h1>
+      <p class="auth-subtitle">Join Shopio to save your shipping address and track every order.</p>
+
+      <div id="auth-alert" class="alert alert-error" style="display:none;" role="alert"></div>
+
+      <form id="auth-form" data-auth-mode="register">
+        <div class="form-group">
+          <label class="form-label" for="auth-name">Full Name</label>
+          <input class="form-control" id="auth-name" name="name" type="text" required minlength="2" autocomplete="name" placeholder="Alex Morgan" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="auth-email">Email Address</label>
+          <input class="form-control" id="auth-email" name="email" type="email" required autocomplete="email" placeholder="alex@example.com" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="auth-password">Password (min 8 characters)</label>
+          <input class="form-control" id="auth-password" name="password" type="password" required minlength="8" autocomplete="new-password" placeholder="Create a strong password" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="auth-phone">Phone (optional)</label>
+          <input class="form-control" id="auth-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Create Account</button>
+      </form>
+
+      <p style="margin-top:1.25rem;font-size:0.9rem;color:var(--text-secondary);text-align:center;">
+        Already have an account? <a href="/login.html" style="color:var(--orange-600);font-weight:700;">Sign in</a>
+      </p>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>
+

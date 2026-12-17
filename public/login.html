@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Login — Shopio</title>
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main-content" class="container">
+    <section class="card auth-wrapper">
+      <h1>Welcome Back</h1>
+      <p class="auth-subtitle">Sign in to your Shopio account to check out and view orders.</p>
+
+      <div id="auth-alert" class="alert alert-error" style="display:none;" role="alert"></div>
+
+      <form id="auth-form" data-auth-mode="login">
+        <div class="form-group">
+          <label class="form-label" for="auth-email">Email Address</label>
+          <input class="form-control" id="auth-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="auth-password">Password</label>
+          <input class="form-control" id="auth-password" name="password" type="password" required autocomplete="current-password" placeholder="Enter your password" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Sign In</button>
+      </form>
+
+      <p style="margin-top:1.25rem;font-size:0.9rem;color:var(--text-secondary);text-align:center;">
+        New to Shopio? <a href="/register.html" style="color:var(--orange-600);font-weight:700;">Create an account</a>
+      </p>
+      <p style="margin-top:0.5rem;font-size:0.84rem;color:var(--text-muted);text-align:center;">
+        Store administrator? <a href="/admin-login.html" style="color:var(--navy-800);font-weight:700;">Admin Login</a>
+      </p>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>
+
